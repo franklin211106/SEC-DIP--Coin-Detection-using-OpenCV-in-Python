@@ -1,6 +1,6 @@
 # SEC-DIP--Coin-Detection-using-OpenCV-in-Python
-### Name : Joshua Clement D
-### Reg.No": 212224040143
+### Name : FRANKLIN F
+### Reg.No": 212224240041
 
 # Aim:
 To develop an AI-based image processing system that can automatically detect and count coins in an image using Python and OpenCV, while visualizing all the intermediate processing steps such as grayscale conversion, blurring, edge detection, and contour detection.
@@ -43,7 +43,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 import os
-image_path = "coin.jpg" 
+image_path = "images.jpeg" 
 # Load image
 image = cv2.imread(image_path)
 if image is None:
@@ -111,10 +111,10 @@ plt.show()
 ```
 
 # Output
+<img width="1297" height="552" alt="image" src="https://github.com/user-attachments/assets/08a0bcdc-6682-4912-a06d-9853392c055d" />
 
-<img width="950" height="500" alt="download" src="https://github.com/user-attachments/assets/a52fbd80-94e2-4bca-bfc8-3212f0711f5d" />
+<img width="1368" height="307" alt="image" src="https://github.com/user-attachments/assets/f229115f-5e67-435e-9d91-bec21de1cd4a" />
 
-<img width="1990" height="456" alt="download" src="https://github.com/user-attachments/assets/4eb1b732-9f46-4e32-b1fc-f42d7a07dfd1" />
 
 # Result
 
